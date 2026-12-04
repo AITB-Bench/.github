@@ -20,8 +20,8 @@ A checker that cannot fail is not a check — every instrument is published with
 
 Three of them are proposed upstream to [AISBench/benchmark](https://github.com/AISBench/benchmark/pull/742) as `tools/attestation/`, in response to two findings from published benchmark audits:
 
-- gold answers failing their own graders: 4 of 113 in DeepSWE, 3 of 731 in SWE-bench Pro;
-- most benchmarks shipping no runnable replication script: 17 of 24.
+- gold answers failing their own graders: 4 of 113 in DeepSWE, 3 of 731 in SWE-bench Pro, 6 of 89 in Terminal-Bench 2.1 (June Kim, *How to Audit a Benchmark*, 2026);
+- most benchmarks shipping no runnable replication script: 17 of 24 (BetterBench, NeurIPS 2024).
 
 ## Scope
 
